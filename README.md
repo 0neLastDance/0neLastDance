@@ -97,7 +97,7 @@ src="https://files.catbox.moe/2hwd16.png">
 
 𝘐'𝘮 𝘵𝘳𝘶𝘭𝘺 𝘨𝘳𝘢𝘵𝘦𝘧𝘶𝘭 𝘵𝘰 𝘩𝘢𝘷𝘦 𝘺𝘰𝘶. 𝘔𝘺 𝘵𝘳𝘶𝘦 𝘢𝘯𝘥 𝘣𝘦𝘴𝘵 𝘮𝘢𝘵𝘦, 𝘐𝘤𝘩 𝘭𝘪𝘦𝘣𝘦 𝘥𝘪𝘤𝘩!
 
-
+<sub> Credit to [ethan](https://github.com/Heart0fGold) for this one
 
 </details>
 
