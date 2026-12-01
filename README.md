@@ -1,6 +1,6 @@
-ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ![](https://file.garden/afCBSomVkE7pGBM5/ezgif-6b3186b436cf9da3.png) 
+ㅤㅤㅤㅤㅤㅤㅤ![](https://file.garden/afCBSomVkE7pGBM5/ezgif-77bc0b95442ecde2.png) 
 
-$\color{#f6c049}\small{\textsf{“ James? Come on we haven't finish talking yet!”}}$ 
+$\color{#56423b}\small{\textsf{“ He still felt empty. It's felt like there was a gap in there. Deep inside of him. ”}}$ 
 #
 
 
