@@ -3,7 +3,9 @@
 
 
 $\color{#56423b}\small{\textsf{“ He still felt empty. It's felt like there was a gap in there. Deep inside of him. ”}}$ 
-#
+![](https://file.garden/afCBSomVkE7pGBM5/f21ab4ad0e9dd0623f308c91c587d3b7.png)
+
+
 
 
 
