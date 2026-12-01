@@ -16,6 +16,25 @@ $\color{#5b5442}\small{\textsf{ㅤ}}$
 $\color{#5b5442}\small{\textsf{ ㅤ }}$
 $\color{#5b5442}\small{\textsf{ㅤ}}$
  $\color{#877243}\small{\textsf{ Call me Daniel or as the locals call me James  }}$ <sup><sub>  /ref  </sub></sup>
+
+
  
- $\color{#cb9940}\small{\textsf{ Prefer masc pronouns  }}$
+ 
+ $\color{#cb9940}\small{\textsf{ Prefer masc pronouns   ㅤ 
+◞
+ㅤ 
+fictkin
+ }}$ 
+ ㅤㅤ ㅤㅤ ㅤㅤ ㅤㅤ [¹](https://gbp.miraheze.org/wiki/Scared_French_Soldier) ㅤㅤ[²](https://stardewvalleywiki.com/Harvey) ㅤㅤ[³](https://epicthemusical.fandom.com/wiki/Polites)
+
+ 
+ㅤ
+ㅤㅤ $\color{#524b38}\small{\textsf{Do not interact if:}}$   ㅤ $\color{#786948}\scriptsize{\textsf{You are under 12, 20+}}$
+ㅤㅤㅤㅤ $\color{#ca983f}\scriptsize{\textsf{Probelmatic fandoms/medias}}$ $\color{#ca983f}\scriptsize{\textsf{. }}$
+ 
+
+ ㅤㅤ  <img align="left" src="https://file.garden/afCBSomVkE7pGBM5/daawdadw.png" width="500" /> 
+
+![](https://file.garden/afCBSomVkE7pGBM5/f21ab4ad0e9dd0623f308c91c587d3b7.png)
+
 
