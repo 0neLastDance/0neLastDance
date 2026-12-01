@@ -1,4 +1,4 @@
-ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ![](https://file.garden/afCBSomVkE7pGBM5/ezgif-34f4204e1fd71f1c.jpg)  
+ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ![](https://file.garden/afCBSomVkE7pGBM5/%3F%3F%3Fg)  
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ![](https://file.garden/afCBSomVkE7pGBM5/ezgif-3f7c12964ec06ba9.png)
 
 $\color{#56423b}\small{\textsf{“ He still felt empty. It's felt like there was a gap in there. Deep inside of him. ”}}$ 
@@ -8,9 +8,9 @@ $\color{#56423b}\small{\textsf{“ He still felt empty. It's felt like there was
 
  <img align="left" src="https://file.garden/afCBSomVkE7pGBM5/ezgif-289fc2085a245389.png" width="270" />      
 
-$\color{#56423b}\small{\textsf{ “ That's used to be filled with a thing—or }}$ $\color{#ca983f}\small{\textsf{ someone }}$ $\color{#56423b}\small{\textsf{ —he valued the most in his life ” }}$
+$\color{#56423b}\small{\textsf{ “ That's used to be filled with a thing—or }}$ $\color{#ca983f}\small{\textsf{ someone }}$ $\color{#56423b}\small{\textsf{ —he valued the most in his life. ” }}$
 
 
-
+$\color{#5b5442}\small{\textsf{ ᶻ 𝗓 𐰁 }}$
 
 
