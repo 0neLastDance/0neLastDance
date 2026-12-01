@@ -6,6 +6,9 @@ $\color{#56423b}\small{\textsf{“ He still felt empty. It's felt like there was
 ![](https://file.garden/afCBSomVkE7pGBM5/f21ab4ad0e9dd0623f308c91c587d3b7.png)
 
 
+ <img align="left" src="https://file.garden/afCBSomVkE7pGBM5/ezgif-289fc2085a245389.png" width="270" />      
+
+$\color{#56423b}\small{\textsf{ “ That's used to be filled with a thing—or }}$ $\color{#ca983f}\small{\textsf{ someone }}$ $\color{#56423b}\small{\textsf{ —he valued the most in his life ” }}$
 
 
 
