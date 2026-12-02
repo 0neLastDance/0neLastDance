@@ -9,7 +9,9 @@ $\color{#56423b}\small{\textsf{ ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ“ That'
 
 
 
-ㅤㅤㅤ<a href="https://rentry.co/Sealed_Fate"><img src="https://file.garden/afCBSomVkE7pGBM5/ezgif-1ca87927c15edc1a.png" ></img>  </a>ㅤㅤㅤㅤㅤㅤ  <a href="https://sunnydays.atabook.org/"><img src="https://file.garden/afCBSomVkE7pGBM5/ezgif-5ac096e834cced59.png" ></img>  </a>ㅤㅤㅤㅤㅤㅤ  <a href="https://jacobdotcom.straw.page/"><img src="https://file.garden/afCBSomVkE7pGBM5/ezgif-6b4d85d63712f79e.png" ></img>  </a>
+ㅤㅤㅤ<a href="https://rentry.co/Sealed_Fate"><img src="https://file.garden/afCBSomVkE7pGBM5/ezgif-1ca87927c15edc1a.png" ></img>  </a>ㅤㅤㅤㅤㅤㅤㅤ  <a href="https://sunnydays.atabook.org/"><img src="https://file.garden/afCBSomVkE7pGBM5/ezgif-5ac096e834cced59.png" ></img>  </a>ㅤㅤㅤㅤㅤㅤㅤ  <a href="https://jacobdotcom.straw.page/"><img src="https://file.garden/afCBSomVkE7pGBM5/ezgif-6b4d85d63712f79e.png" ></img>  </a>
+
+ㅤㅤㅤㅤㅤㅤ  ㅤㅤㅤㅤㅤㅤ  ㅤㅤㅤㅤㅤㅤ ㅤㅤㅤㅤㅤ <img align="center" src="https://file.garden/afCBSomVkE7pGBM5/ezgif-3f7c12964ec06ba9.png" width="200" />  
 
 
 
