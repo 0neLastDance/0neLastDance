@@ -9,7 +9,7 @@ $\color{#56423b}\small{\textsf{ ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ“ That'
 
 
 
-<a href="https://stackoverflow.com/"><img src="RELATIVE_PATH_TO_IMAGE"></img> width="1200" </a>
+ㅤㅤㅤ<a href="https://rentry.co/Sealed_Fate"><img src="https://file.garden/afCBSomVkE7pGBM5/ezgif-399c01c6768020a1.png" ></img>  </a>
 
 
 
